@@ -10,9 +10,11 @@ I'm an engineer with an MBA, so I check the business case, build the first versi
 
 Engineering taught me to understand complex things. Marketing lets me make them simple.
 
-I grew up in North Africa, worked with European and US markets, and have lived in Japan for years. So I translate twice: **a complex product into a simple idea, and one culture into another.**
+I grew up in North Africa, worked with European and US markets, and have lived in Japan for years. 
+So I translate twice: **a complex product into a simple idea, and one culture into another.**
 
-My favorite tool is not in my toolbox below: **the analogy.** If people can compare it to something they already know, they understand it in seconds.
+My favorite tool is not in my toolbox below: **the analogy.** 
+If people can compare it to something they already know, they understand it in seconds.
 
 ### Problems I'm solving
 
